@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+services:
+  postgres:
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: [development-data:/var/lib/postgresql/data]
+volumes:
+  development-data:
